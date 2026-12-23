@@ -1,0 +1,65 @@
+contracts:
+  fee-percent: 10
+  max-per-player: 5
+  max-deliveries: 45
+  expire-days: 3
+  min-price: 1
+  max-price: 1000000
+missions:
+  timezone: Asia/Manila
+  all-done-bonus: 100
+  # Format: "TYPE TARGET AMOUNT". Types: BREAK, KILL, FISH, CRAFT, SMELT, BREED, TRADE
+  easy:
+    reward: 50
+    pool:
+      - "BREAK WHEAT 64"
+      - "BREAK CARROTS 64"
+      - "BREAK POTATOES 64"
+      - "BREAK BEETROOTS 32"
+      - "FISH ANY 10"
+      - "BREAK LOGS 64"
+      - "BREAK STONE 128"
+      - "CRAFT BREAD 32"
+      - "BREAK SUGAR_CANE 64"
+      - "BREAK SAND 64"
+      - "BREAK DIRT 128"
+      - "SMELT ANY 32"
+      - "BREED ANY 5"
+      - "KILL SPIDER 10"
+      - "CRAFT TORCH 64"
+  medium:
+    reward: 100
+    pool:
+      - "KILL ZOMBIE 30"
+      - "KILL SKELETON 20"
+      - "KILL CREEPER 10"
+      - "BREAK IRON_ORE,DEEPSLATE_IRON_ORE 32"
+      - "BREAK COAL_ORE,DEEPSLATE_COAL_ORE 64"
+      - "BREAK COPPER_ORE,DEEPSLATE_COPPER_ORE 48"
+      - "BREED ANY 15"
+      - "SMELT ANY 64"
+      - "BREAK WHEAT 192"
+      - "BREAK LOGS 192"
+      - "FISH ANY 20"
+      - "KILL DROWNED 15"
+      - "BREAK NETHER_WART 64"
+      - "BREAK NETHER_QUARTZ_ORE 48"
+      - "TRADE ANY 8"
+  hard:
+    reward: 200
+    pool:
+      - "BREAK DIAMOND_ORE,DEEPSLATE_DIAMOND_ORE 10"
+      - "KILL BLAZE 10"
+      - "KILL ENDERMAN 5"
+      - "FISH ANY 30"
+      - "TRADE ANY 20"
+      - "BREAK GOLD_ORE,DEEPSLATE_GOLD_ORE 24"
+      - "BREAK REDSTONE_ORE,DEEPSLATE_REDSTONE_ORE 32"
+      - "KILL WITHER_SKELETON 8"
+      - "KILL WITCH 5"
+      - "BREAK OBSIDIAN 20"
+      - "KILL PIGLIN_BRUTE 3"
+      - "BREAK ANCIENT_DEBRIS 3"
+      - "KILL PHANTOM 6"
+      - "BREAK LAPIS_ORE,DEEPSLATE_LAPIS_ORE 24"
+      - "KILL GHAST 3"
